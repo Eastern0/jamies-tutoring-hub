@@ -30,16 +30,18 @@
   <script>
     const statusEl = document.getElementById("status");
     const config = {
-      dataUrl: "https://files.catbox.moe/yuc3au.data",
+      dataUrl: "./amongus-build/OldCrewWeb.data",
       frameworkUrl: "./OldCrewWeb.framework.js",
-      codeUrl: "https://files.catbox.moe/xf2mnv.wasm",
+      codeUrl: "./amongus-build/OldCrewWeb.wasm",
       companyName: "Classic Experiences",
       productName: "Classic Crew",
       productVersion: "1.0",
       autoSyncPersistentDataPath: true
     };
 
-    createUnityInstance(document.querySelector("#unity-canvas"), config)
+    createUnityInstance(document.querySelector("#unity-canvas"), config, (progress) => {
+      statusEl.textContent = "Loading Classic Crew... " + Math.round(progress * 100) + "%";
+    })
       .then(() => { statusEl.style.display = "none"; })
       .catch(error => {
         console.error(error);
