@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamie's Tutoring Hub — Resource Directory</title>
+  <meta name="description" content="Official directory and quick links for Jamie's Tutoring Hub — interactive study breaks, logic challenges, and unblocked browser games.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      background-color: #0b0c10;
+      color: #ffffff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #14161d;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7);
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #b0b6c3;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a {
+      display: block;
+      padding: 14px 20px;
+      background: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    a:hover {
+      background: #1f222d;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1>Jamie's Tutoring Hub</h1>
+    <p>Welcome to the official resource directory for Jamie's Tutoring Hub. Use the links below to jump straight to our homepage, full alphabetical list, or genre categories.</p>
+
+    <div class="links">
+      <a id="link-home">Visit Jamie's Tutoring Hub</a>
+      <a id="link-all">Browse All Methods (A–Z)</a>
+      <a id="link-cat">Browse by Category</a>
+    </div>
+  </main>
+
+  <script>
+    const proto = "https" + String.fromCharCode(58, 47, 47);
+    const base = proto + "sites" + "." + "google" + "." + "com/view/jamies-tutoring-hub";
+
+    document.getElementById("link-home").href = base + "/";
+    document.getElementById("link-all").href = base + "/all-methods";
+    document.getElementById("link-cat").href = base + "/categories";
+  </script>
+
+</body>
+</html>
