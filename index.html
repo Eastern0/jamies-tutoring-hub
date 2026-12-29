@@ -22,7 +22,7 @@
       padding: 24px;
     }
     .card {
-      max-width: 520px;
+      max-width: 540px;
       width: 100%;
       background: #14161d;
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -33,26 +33,39 @@
     }
     h1 {
       font-size: 26px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 16px;
+      color: #8b92a5;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 24px 0 12px;
     }
     p {
       color: #b0b6c3;
       font-size: 15px;
       line-height: 1.5;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .links {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
     }
     a {
       display: block;
-      padding: 14px 20px;
+      padding: 14px 16px;
       background: #000000;
       color: #ffffff;
       text-decoration: none;
       font-weight: 700;
+      font-size: 15px;
       border-radius: 16px;
       border: 1px solid rgba(255, 255, 255, 0.15);
       transition: transform 0.2s ease, background 0.2s ease;
@@ -67,12 +80,22 @@
 
   <main class="card">
     <h1>Jamie's Tutoring Hub</h1>
-    <p>Welcome to the official resource directory for Jamie's Tutoring Hub. Use the links below to jump straight to our homepage, full alphabetical list, or genre categories.</p>
+    <p>Welcome to the official resource directory for Jamie's Tutoring Hub. Jump straight to our homepage, full alphabetical list, genre categories, or featured games below.</p>
 
     <div class="links">
       <a id="link-home">Visit Jamie's Tutoring Hub</a>
       <a id="link-all">Browse All Methods (A–Z)</a>
       <a id="link-cat">Browse by Category</a>
+    </div>
+
+    <h2>Featured Games</h2>
+    <div class="grid">
+      <a id="link-basket">Basket Random</a>
+      <a id="link-mc">Minecraft 1.8</a>
+      <a id="link-gd">Geometry Dash</a>
+      <a id="link-murder">Murder</a>
+      <a id="link-tag">Tag</a>
+      <a id="link-moto">Moto X3M</a>
     </div>
   </main>
 
@@ -83,6 +106,13 @@
     document.getElementById("link-home").href = base + "/";
     document.getElementById("link-all").href = base + "/all-methods";
     document.getElementById("link-cat").href = base + "/categories";
+
+    document.getElementById("link-basket").href = base + "/all-methods/basket-random";
+    document.getElementById("link-mc").href = base + "/all-methods/minecraft-1-8";
+    document.getElementById("link-gd").href = base + "/all-methods/geometry-dash";
+    document.getElementById("link-murder").href = base + "/all-methods/murder";
+    document.getElementById("link-tag").href = base + "/all-methods/tag";
+    document.getElementById("link-moto").href = base + "/all-methods/moto-x3m";
   </script>
 
 </body>
